@@ -17,7 +17,7 @@ Here, I added a Notification and Sign In icon on the top right corner to a alrea
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_2_ss_3.PNG)
 
 ## _3. Creation of a grid of different colors :_
-In this, I have created a grid of different colors with width and height of 70 . And attached the screen shots of the page
+In this, I have created a grid of different colors with a width and height of 70. I have used an element called grid to make the grid, unordered list for each row in the grid and style element to mention the color in it. Below are the screen shots of the page.
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_3_ss_1.PNG)
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_3_ss_2.PNG)
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_3_ss_3.PNG)
