@@ -9,7 +9,7 @@ I have created a HTML page about Ice cream and included pictures, videos and you
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_1_ss_4.PNG)
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_1_ss_5.PNG)
 
-## _2. Addition of icons and recently searched pages on google :_
+## _2. Addition of icons and recently searched pages on google page :_
 Here, I added a Notification and Sign In icon on the top right corner to a already existing Google page. I also added 8 recently searched tabs to the page using "flex" element and when clicked on any page it redirects us to that page on a new tab. Below are the screen shots of  the Google page, HTML and CSS code I used.
  
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/Source/ICP2/task_2_ss_1.PNG)
