@@ -1,1 +1,1 @@
-ICP3
+# Welcome to the ICP3 wiki!
