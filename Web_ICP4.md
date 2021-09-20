@@ -1,4 +1,4 @@
-# Welcome to the ICP3 wiki!
+# Welcome to the ICP4 wiki!
 
 ## Task 1 - Hover Image : 
 In this task, I have written JavaScript code using events in jQuery to display an image on the top row when the user mouse hovers on that image along with the text on it. Below are the screenshots of the output and part of the HTML, JavaScript and CSS code used.
