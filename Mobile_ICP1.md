@@ -1,7 +1,7 @@
 # Welcome to ICP 8 Wiki!
 
 ## Details of the Group: 
-### Web ICP 8:
+### Mobile ICP 8:
 <br>ICP Group number : 23 
 <br>Name : Lakshmi Manjusha Namburi
 <br>Email : mnb2v@umsystem.edu
