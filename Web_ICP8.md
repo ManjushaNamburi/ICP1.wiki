@@ -46,7 +46,7 @@
 #### Code snippet for activity_main.xml :
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP8/Screenshots/Main_xml.PNG) 
 #### Code snippet for activity_home.xml : 
-![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP8/Screenshots/Home_java.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP8/Screenshots/Home_xml.PNG)
 
 ### The screen shots of Java files :
 #### Below is code snippet for Home page:
