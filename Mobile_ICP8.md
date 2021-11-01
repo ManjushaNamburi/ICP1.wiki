@@ -12,19 +12,6 @@
 <br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP7-shravyakanchi/tree/main/Source/src/app
 
 
-# Welcome to ICP_8 Wiki!
-
-## Details of the Group: 
-### Mobile ICP_8:
-<br>ICP Group number : 23 
-<br>Names : Shravya Sri Kanchi, Lakshmi Manjusha Namburi.
-<br>Email : skff4@umsystem.edu , mnb2v@umsystem.edu.
-
-### Partner Details : 
-<br>Partner Name : Lakshmi Manjusha Namburi
-<br>Partner Email : mnb2v@umsystem.edu
-<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ManjushaNamburi/tree/main/Source/src/app
-
 ## Given Task :  For this ICP we have been asked to build a simple mobile login application using JDK and Android Studio that has the following features : 
 * Create the "LOGIN" button in login screen.
 * On clicking the "LOGIN" button, the initial screen must be navigated to welcome screen when the user enters the valid login credentials else the app should display the "error message" saying "invalid user credentials".
