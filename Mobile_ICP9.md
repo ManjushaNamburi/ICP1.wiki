@@ -20,7 +20,7 @@
 
 ### Description about the "Pizza Ordering" Application Task: 
 
-* Firstly, I have First I have created three empty Activities with file extensions as .java and .xml.
+* Firstly, I have created three empty Activities with file extensions as .java and .xml.
 * The empty activities created are used for Welcome page(MainActivity.java, activity_main.xml), order page(OrderActivity.java, activity_order.xml) and the  for Summary page(summaryActivity.java, activity_summary.xml)respectively.
 * In all the three XML files : I have dragged and dropped the required fields like customer name, buttons, checkbox, radio buttons into the layout that will be displayed on the Mobile Application and controlled in a way so that all the fields are properly aligned on the application.
 * In the.java files : I have defined the logic for the Order,Summary and Go to Order buttons so that they perform the required functions  like submitting the order and sending an email of summary of the order, creating the summary and displaying it in the list view and navigate back to order screen respectively.
