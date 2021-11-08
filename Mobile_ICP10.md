@@ -29,38 +29,38 @@
 #### Code snippet for AndroidManifest.xml : 
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/AndroidManifest.PNG)
 #### Code snippet for activity.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Activity_xml.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Activity_xml.PNG)
 #### Code snippet for list_1.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List1_xml.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/List1_xml.PNG)
 #### Code snippet for list_2.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List2_xml.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/List2_xml.PNG)
 
 ### The screen shots of Java files :
 #### Below is code snippet for QueryUtils.java:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Queryutils_java.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Queryutils_java.PNG)
 #### Below is code snippet for Main Activity page:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Mainactivity_java.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Mainactivity_java.PNG)
 
 ### The screen shots of five TO DO tasks : 
 #### Below is code snippet for TO DO - 1:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_1.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Todo_1.PNG)
 #### Below is code snippet for TO DO - 2:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_2.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Todo_2.PNG)
 #### Below is code snippet for TO DO - 3:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_3.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Todo_3.PNG)
 #### Below is code snippet for TO DO - 4:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_4.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Todo_4.PNG)
 #### Below is code snippet for TO DO - 5:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_5.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Todo_5.PNG)
 
 ## Description of how the "EarthQuake" Application works:
 * Initially the Home Screen is displayed where there will be a list of places with the URLS of locations where earthquake is detected along with the Magnitude, Date, time, Location.
-* when the user clicks on any of the place in the list it will be navigated to the "USGS" web page along will all the detailed information about the earth quake.
+* When the user clicks on any of the place in the list it will be navigated to the "USGS" web page along will all the detailed information about the earth quake.
 
 ### Below are the screenshots of the output for the Mobile application: 
 
 #### The below is the screenshot of the Home screen of the "Earthquake" Application: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_1.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Output_1.PNG)
 
 #### The below is the screenshot of the screen after navigating to USGS web page with earthquake information :
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_2.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP10/Screenshots/Output_2.PNG)
