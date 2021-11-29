@@ -1,7 +1,7 @@
 # Welcome to ICP 12 Wiki!
 
 ## Details of the Group: 
-### Mobile ICP 10 :
+### Mobile ICP 12 :
 <br>ICP Group number : 23 
 <br>Name : Lakshmi Manjusha Namburi
 <br>Email : mnb2v@umsystem.edu
