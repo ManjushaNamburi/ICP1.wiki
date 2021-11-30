@@ -32,9 +32,10 @@
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/SQLite_activity_code.PNG)
 
 ### The screen shots of code snippets for this task : 
-#### The below are the screenshots for Delete and Logout code : 
+#### The below are the screenshots for Update and Delete code : 
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/SQLite_code.PNG)
 
+### The screen shots below are the output of the SQLite task : 
 #### The below is the screenshot of the Home screen of the "Employee/Employer" Activity Page: 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_homepage.PNG)
 
@@ -49,10 +50,12 @@
 * I have added Logout Feature to the application.
 * In the Java file I have added the functionality for Logout button which when clicked we will get redirected from home page to sign in page. 
 
-
-## Description of how the "Employer/Employee" activity and "Login/Logout"  Application works:
-* Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
-* After the details we have added the update and delete buttons to the employee page which when clicked the user can update the details of the employee or delete the existing details respectively.
+## Description of how the SignUp/SignIn Application works:
+* Initially, the Home Screen has the SignUp/SignIn buttons which when clicked the user can enter the respective details. 
+* After the details are entered, an account will be created for the user.
+* Then it takes the user to the SignIn page.
+* Once the user signs in, he/she can update the name and phone number using the Update button.
+* I have included the Logout which when clicked, it redirects user to the SignIn/SignUp page. Similarly using the delete button, the account can be deleted and the user will be redirected to the SignIn page.
 * Using Firebase we have created the Delete and logout buttons to the existing user details page which when clicked the user can delete the details of the user as well as logout after signing in.
 
 ### Below are the screenshots of the output for the Mobile application: 
