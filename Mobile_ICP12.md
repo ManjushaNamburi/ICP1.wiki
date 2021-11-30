@@ -46,10 +46,6 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employee.PNG)
 
 
-### Description about the "Signing/Signup" with Firebase Task: 
-* I have added Logout Feature to the application.
-* In the Java file I have added the functionality for Logout button which when clicked we will get redirected from home page to sign in page. 
-
 ## Description of how the SignUp/SignIn Application works:
 * Initially, the Home Screen has the SignUp/SignIn buttons which when clicked the user can enter the respective details. 
 * After the details are entered, an account will be created for the user.
