@@ -52,24 +52,24 @@
 * Then it takes the user to the SignIn page.
 * Once the user signs in, he/she can update the name and phone number using the Update button.
 * I have included the Logout which when clicked, it redirects user to the SignIn/SignUp page. Similarly using the delete button, the account can be deleted and the user will be redirected to the SignIn page.
-* Using Firebase we have created the Delete and logout buttons to the existing user details page which when clicked the user can delete the details of the user as well as logout after signing in.
+* Also, included the screenshot of the date saved in Realtime Database of FireBase.
 
 ### Below are the screenshots of the output for the Mobile application: 
 
 #### The below is the screenshot of the Home Screen: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home.PNG)
-
-#### The below is the screenshot of the database: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
-
-#### The below is the screenshot of the Realtime database: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_realtimedatabase.PNG)
-
-#### The below is the screenshot of the Sign in screen: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_signin.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/Firebase_home.PNG)
 
 #### The below is the screenshot of the Sign up screen:
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_signup.PNG)
 
+#### The below is the screenshot of the Sign in screen: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_signin.PNG)
+
+#### The below is the screenshot of the database: 
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/Firebase_realtimedatabase.PNG)
+
 #### The below is the screenshot of the Logout and Delete screen:
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_update_delete.PNG)
+
+#### The below is the screenshot of the Realtime database: 
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/Firebase_database.PNG)
