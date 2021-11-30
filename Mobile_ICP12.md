@@ -51,7 +51,7 @@
 * After the details are entered, an account will be created for the user.
 * Then it takes the user to the SignIn page.
 * Once the user signs in, he/she can update the name and phone number using the Update button.
-* I have included the Logout which when clicked, it redirects user to the SignIn/SignUp page. Similarly using the delete button, the account can be deleted and the user will be redirected to the SignIn page.
+* I have included the Logout button which when clicked, it redirects user to the SignIn/SignUp page. Similarly using the delete button, the account can be deleted and the user will be redirected to the SignIn page.
 * Also, included the screenshot of the date saved in Realtime Database of FireBase.
 
 ### Below are the screenshots of the output for the Mobile application: 
