@@ -27,22 +27,28 @@
 * I have created an instance for the database and used the Where clause to select the record to be deleted.
 * I have also added UpdatetoDB() function for updating the employee records then I have created an instance for the database and used the Where clause to select the record to be updated as well.
 
-### The below screen shots are the code snippets for the SQL lite task:
+### The below screen shots are the code snippets for the SQLite task:
 #### The below is the screenshot for activity page
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_activity_code.PNG)
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_code.PNG)
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/SQLite_activity_code.PNG)
+
+### The screen shots of code snippets for this task : 
+#### The below are the screenshots for Delete and Logout code : 
+![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP12/Screenshots/SQLite_code.PNG)
+
+#### The below is the screenshot of the Home screen of the "Employee/Employer" Activity Page: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_homepage.PNG)
+
+#### The below is the screenshot of the screen for entering Employer Details
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employer.PNG)
+
+#### The below is the screenshot of the screen for entering Employee Details :
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employee.PNG)
+
 
 ### Description about the "Signing/Signup" with Firebase Task: 
 * I have added Logout Feature to the application.
 * In the Java file I have added the functionality for Logout button which when clicked we will get redirected from home page to sign in page. 
 
-### The screen shots of code snippets for this task : 
-#### The below are the screenshots for the Delete, logout and home page code : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_homeactivity_code.PNG)
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home_code.PNG)
-
-#### The below is the screenshot of the database: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
 
 ## Description of how the "Employer/Employee" activity and "Login/Logout"  Application works:
 * Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
@@ -51,17 +57,11 @@
 
 ### Below are the screenshots of the output for the Mobile application: 
 
-#### The below is the screenshot of the Home screen of the "Employee/Employer" Activity Page: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_homepage.PNG)
-
-#### The below is the screenshot of the screen for entering Employee Details :
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employee.PNG)
-
-#### The below is the screenshot of the screen for entering Employer Details
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employer.PNG)
-
 #### The below is the screenshot of the Home Screen: 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home.PNG)
+
+#### The below is the screenshot of the database: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
 
 #### The below is the screenshot of the Realtime database: 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_realtimedatabase.PNG)
