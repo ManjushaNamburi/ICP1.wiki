@@ -46,7 +46,7 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employee.PNG)
 
 
-## Description of how the SignUp/SignIn Application works:
+## Description of how the SignUp/SignIn Application works with Firebase :
 * Initially, the Home Screen has the SignUp/SignIn buttons which when clicked the user can enter the respective details. 
 * After the details are entered, an account will be created for the user.
 * Then it takes the user to the SignIn page.
