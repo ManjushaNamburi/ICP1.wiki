@@ -40,6 +40,5 @@
 
 #### Below are the screenshots of Event Creation : 
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP14/Documentation/Eventpage1.PNG)
-![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP14/Documentation/Eventpage2.PNG)
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP14/Documentation/Eventcreated.PNG)
 ![](https://github.com/ManjushaNamburi/ICP1/blob/main/ICP14/Documentation/Eventdetails.PNG)
